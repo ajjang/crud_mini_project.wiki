@@ -1,6 +1,6 @@
 * Welcome to the crud_mini_project wiki!
 
-### 주제:
+### 주제
 
 ### 역할 분담 (총 10개 이상의 함수):
 * C
